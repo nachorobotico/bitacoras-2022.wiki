@@ -51,8 +51,8 @@ if __name__ =='__main__':
 	main()
   
   
-  Bitácora 2:
-  Para empezar está segunda capacitación, se presentó las herramientas para trabajar con ROS, las cuales serían necesarias para el desarrollo de los desafios.
+Bitácora 2:
+Para empezar está segunda capacitación, se presentó las herramientas para trabajar con ROS, las cuales serían necesarias para el desarrollo de los desafios.
   Además de las herramientas entregadas, se dió a conocer conceptos importantes relacionados con el trabajo, tales como: la definición de username, hostname, nodo en ROS, como crear ese nodo,
   como subscribirse a un nodo, como es la conexión SSH, etc. Todo esto mencionado fue muy útil para realizar el desfio semanal, y aprender un poco más sobre la computación.
   
